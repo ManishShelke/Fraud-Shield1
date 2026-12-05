@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --brand-orange: #EC5E27;
+  --brand-orange-hover: #D9511C;
+  --bg-milk: #FDFDF1;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F4F2E6;
+  --text-primary: #171717;
+  --text-secondary: #555555;
+  --border-subtle: #E6E3D7;
+  --status-danger: #B42318;
+  --status-danger-bg: #FDF2F2;
+  --status-caution: #9A3412;
+  --status-caution-bg: #FFF7ED;
+  --status-success: #166534;
+  --status-success-bg: #F0FDF4;
+
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-milk);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: var(--bg-milk);
+    color: var(--text-primary);
+    line-height: 1.6;
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    color: var(--text-primary);
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--text-primary);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
