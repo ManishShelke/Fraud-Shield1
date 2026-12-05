@@ -1,0 +1,6 @@
+{
+  "name": "FraudShield AI",
+  "description": "Spot the scam. Stop the threat. Multimodal AI intervention for digital arrest scams through audio, image, video, and text analysis.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
